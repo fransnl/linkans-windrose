@@ -1,0 +1,990 @@
+Initializing PakPlatformFile
+Reading toc: ../../../R5/Content/Paks/global.utoc
+Toc loaded : ../../../R5/Content/Paks/global.utoc, Id=ffffffffffffffff, Order=0, EntryCount=1, SignatureHash=0000000000000000000000000000000000000000
+Mounting container '../../../R5/Content/Paks/global.utoc' in location slot 0
+Initialized I/O dispatcher file backend. Mounted the global container: ../../../R5/Content/Paks/global.utoc
+Found Pak file ../../../R5/Content/Paks/pakchunk3-release-egs-game-coop.pak attempting to mount.
+Mounting pak file ../../../R5/Content/Paks/pakchunk3-release-egs-game-coop.pak.
+Mounted Pak file '../../../R5/Content/Paks/pakchunk3-release-egs-game-coop.pak', mount point: '../../../R5/Config/'
+Found Pak file ../../../R5/Content/Paks/pakchunk0_s4-Windows.pak attempting to mount.
+Mounting pak file ../../../R5/Content/Paks/pakchunk0_s4-Windows.pak.
+Reading toc: ../../../R5/Content/Paks/pakchunk0_s4-Windows.utoc
+Toc loaded : ../../../R5/Content/Paks/pakchunk0_s4-Windows.utoc, Id=8dd27f327b0cc6a3, Order=3, EntryCount=5461, SignatureHash=0000000000000000000000000000000000000000
+Mounting container '../../../R5/Content/Paks/pakchunk0_s4-Windows.utoc' in location slot 0
+Mounted IoStore container "../../../R5/Content/Paks/pakchunk0_s4-Windows.utoc"
+Mounting container: Id=8dd27f327b0cc6a3, Order=3, NumPackages=5053
+Mounted Pak file '../../../R5/Content/Paks/pakchunk0_s4-Windows.pak', mount point: '../../../R5/Content/UI/System/Fonts/'
+Found Pak file ../../../R5/Content/Paks/pakchunk0_s3-Windows.pak attempting to mount.
+Mounting pak file ../../../R5/Content/Paks/pakchunk0_s3-Windows.pak.
+Reading toc: ../../../R5/Content/Paks/pakchunk0_s3-Windows.utoc
+Toc loaded : ../../../R5/Content/Paks/pakchunk0_s3-Windows.utoc, Id=ffa5f51519a228e0, Order=3, EntryCount=15229, SignatureHash=0000000000000000000000000000000000000000
+Mounting container '../../../R5/Content/Paks/pakchunk0_s3-Windows.utoc' in location slot 0
+Mounted IoStore container "../../../R5/Content/Paks/pakchunk0_s3-Windows.utoc"
+Mounting container: Id=ffa5f51519a228e0, Order=3, NumPackages=14918
+Mounted Pak file '../../../R5/Content/Paks/pakchunk0_s3-Windows.pak', mount point: '/'
+Found Pak file ../../../R5/Content/Paks/pakchunk0_s2-Windows.pak attempting to mount.
+Mounting pak file ../../../R5/Content/Paks/pakchunk0_s2-Windows.pak.
+Reading toc: ../../../R5/Content/Paks/pakchunk0_s2-Windows.utoc
+Toc loaded : ../../../R5/Content/Paks/pakchunk0_s2-Windows.utoc, Id=cc80ec1696fa9396, Order=3, EntryCount=7808, SignatureHash=0000000000000000000000000000000000000000
+Mounting container '../../../R5/Content/Paks/pakchunk0_s2-Windows.utoc' in location slot 0
+Mounted IoStore container "../../../R5/Content/Paks/pakchunk0_s2-Windows.utoc"
+Mounting container: Id=cc80ec1696fa9396, Order=3, NumPackages=5242
+Mounted Pak file '../../../R5/Content/Paks/pakchunk0_s2-Windows.pak', mount point: '/'
+Found Pak file ../../../R5/Content/Paks/pakchunk0_s1-Windows.pak attempting to mount.
+Mounting pak file ../../../R5/Content/Paks/pakchunk0_s1-Windows.pak.
+Reading toc: ../../../R5/Content/Paks/pakchunk0_s1-Windows.utoc
+Toc loaded : ../../../R5/Content/Paks/pakchunk0_s1-Windows.utoc, Id=6fa258e6e348c9a6, Order=3, EntryCount=7514, SignatureHash=0000000000000000000000000000000000000000
+Failed to mount IoStore container "../../../R5/Content/Paks/pakchunk0_s1-Windows.utoc" [Failed reading 175328 bytes at offset 3990050816 (Read Error)]
+Found Pak file ../../../R5/Content/Paks/pakchunk0-Windows.pak attempting to mount.
+Mounting pak file ../../../R5/Content/Paks/pakchunk0-Windows.pak.
+Reading toc: ../../../R5/Content/Paks/pakchunk0-Windows.utoc
+Toc loaded : ../../../R5/Content/Paks/pakchunk0-Windows.utoc, Id=81e4dd3d9595e447, Order=3, EntryCount=13398, SignatureHash=0000000000000000000000000000000000000000
+Mounting container '../../../R5/Content/Paks/pakchunk0-Windows.utoc' in location slot 0
+Mounted IoStore container "../../../R5/Content/Paks/pakchunk0-Windows.utoc"
+Mounting container: Id=81e4dd3d9595e447, Order=3, NumPackages=11776
+Mounted Pak file '../../../R5/Content/Paks/pakchunk0-Windows.pak', mount point: '../../../'
+Premade AssetRegistry loaded from '../../../R5/AssetRegistry.bin'
+ICU TimeZone Detection - Raw Offset: +1:00, Platform Override: ''
+Session CrashGUID >====================================================
+         Session CrashGUID >   UECC-Windows-EBB6722F43F674F1E92C89A27D225BA6
+         Session CrashGUID >====================================================
+No local boot hotfix file found at: [C:/Users/Elias3000/AppData/Local/R5/Saved/PersistentDownloadDir/HotfixForNextBoot.txt]
+Pre-Initializing Audio Device Manager...
+AudioInfo: 'OPUS' Registered
+Lib vorbis DLL was dynamically loaded.
+AudioInfo: 'OGG' Registered
+AudioInfo: 'ADPCM' Registered
+AudioInfo: 'PCM' Registered
+AudioInfo: 'BINKA' Registered
+AudioInfo: 'RADA' Registered
+Audio Device Manager Pre-Initialized
+Mounting Project plugin AnimationBudgetAllocator
+Mounting Project plugin AsyncLoadingScreen
+Mounting Project plugin DLSSMoviePipelineSupport
+Mounting Project plugin DLSS
+Mounting Project plugin NIS
+Mounting Project plugin StreamlineCore
+Mounting Project plugin StreamlineDLSSG
+Mounting Project plugin StreamlineDeepDVC
+Mounting Project plugin StreamlineNGXCommon
+Mounting Project plugin StreamlineReflex
+Mounting Project plugin Streamline
+Mounting Project plugin UIWidgetsLib
+Mounting Project plugin FSRMovieRenderPipeline
+Mounting Project plugin FSR
+Mounting Project plugin GameSettings
+Mounting Project plugin GameplayMessageRouter
+Mounting Project plugin LiveLinkMvnPlugin
+Mounting Project plugin Mercuna
+Mounting Project plugin R5Thirdparty
+Mounting Project plugin Sentry
+Mounting Project plugin StoveSDKPlugin
+Mounting Project plugin VFExtra
+Mounting Project plugin AssetReferenceRestrictions
+Mounting Project plugin ContentInspector
+Mounting Project plugin R5DataValidation
+Mounting Project plugin R5DynamicItemCapture
+Mounting Project plugin R5InterchangePipeline
+Mounting Project plugin R5LandscapeRenderer
+Mounting Project plugin R5Morphing
+Mounting Project plugin R5PointLightBalancer
+Mounting Project plugin R5PotatoRender
+Mounting Project plugin R5Agones
+Mounting Project plugin R5EosProxy
+Mounting Project plugin R5Mercuna
+Mounting Project plugin R5SteamworksProxy
+Mounting Project plugin R5StoveProxy
+Mounting Project plugin R5WebSniffer
+Mounting Project plugin R5Algorithms
+Mounting Project plugin R5BusinessLogicCore
+Mounting Project plugin R5BusinessRules
+Mounting Project plugin R5CommonUtils
+Mounting Project plugin R5GameRules
+Mounting Project plugin R5Nature
+Mounting Project plugin R5PointOfInterest
+Mounting Project plugin R5Scenario
+Mounting Project plugin R5TerrainGeneratorAPI
+Mounting Project plugin R5TerrainGenerator
+Mounting Project plugin R5WidgetPool
+Mounting Project plugin R5AppMonitoring
+Mounting Project plugin R5JsonAssets
+Mounting Project plugin R5Requirement
+Mounting Project plugin R5SystemResourceMonitor
+Mounting Engine plugin Paper2D
+Mounting Engine plugin AISupport
+Mounting Engine plugin EnvironmentQueryEditor
+Mounting Engine plugin ACLPlugin
+Mounting Engine plugin AnimationData
+Mounting Engine plugin AnimationModifierLibrary
+Mounting Engine plugin AnimationWarping
+Mounting Engine plugin BlendStack
+Mounting Engine plugin ControlRigModules
+Mounting Engine plugin ControlRigSpline
+Mounting Engine plugin ControlRig
+Mounting Engine plugin DeformerGraph
+Mounting Engine plugin IKRig
+Mounting Engine plugin LiveLink
+Mounting Engine plugin MotionWarping
+Mounting Engine plugin PoseSearch
+Mounting Engine plugin RigLogic
+Mounting Engine plugin SkeletalMeshModelingTools
+Mounting Engine plugin TweeningUtils
+Mounting Engine plugin AudioGameplayVolume
+Mounting Engine plugin AudioGameplay
+Mounting Engine plugin AudioInsights
+Mounting Engine plugin Bridge
+Mounting Engine plugin CameraShakePreviewer
+Mounting Engine plugin EngineCameras
+Mounting Engine plugin GameplayCameras
+Mounting Engine plugin ChaosClothAsset
+Mounting Engine plugin ChaosCloth
+Mounting Engine plugin ChaosVD
+Mounting Engine plugin Chooser
+Mounting Engine plugin OpenColorIO
+Mounting Engine plugin OodleNetwork
+Mounting Engine plugin AnimationSharing
+Mounting Engine plugin ConcertMain
+Mounting Engine plugin ConcertSyncClient
+Mounting Engine plugin ConcertSyncCore
+Mounting Engine plugin ConcertSharedSlate
+Mounting Engine plugin NamingTokens
+Mounting Engine plugin PluginUtils
+Mounting Engine plugin UObjectPlugin
+Mounting Engine plugin AssetManagerEditor
+Mounting Engine plugin BlueprintHeaderView
+Mounting Engine plugin BlueprintMaterialTextureNodes
+Mounting Engine plugin ColorGrading
+Mounting Engine plugin ConsoleVariables
+Mounting Engine plugin ContentBrowserAssetDataSource
+Mounting Engine plugin CurveEditorTools
+Mounting Engine plugin DataValidation
+Mounting Engine plugin EditorScriptingUtilities
+Mounting Engine plugin EngineAssetDefinitions
+Mounting Engine plugin FacialAnimation
+Mounting Engine plugin GameplayTagsEditor
+Mounting Engine plugin GeometryMode
+Mounting Engine plugin LightMixer
+Mounting Engine plugin ObjectMixer
+Mounting Engine plugin ProxyLODPlugin
+Mounting Engine plugin SequencerAnimTools
+Mounting Engine plugin SpeedTreeImporter
+Mounting Engine plugin UMGWidgetPreview
+Mounting Engine plugin UVEditor
+Mounting Engine plugin WaveformEditor
+Mounting Engine plugin EnhancedInput
+Mounting Engine plugin DatasmithContent
+Mounting Engine plugin GLTFExporter
+Mounting Engine plugin VariantManagerContent
+Mounting Engine plugin VariantManager
+Mounting Engine plugin AnimToTexture
+Mounting Engine plugin AsyncMessageSystem
+Mounting Engine plugin AutomationUtils
+Mounting Engine plugin BackChannel
+Mounting Engine plugin ChaosCaching
+Mounting Engine plugin ChaosEditor
+Mounting Engine plugin ChaosNiagara
+Mounting Engine plugin ChaosSolverPlugin
+Mounting Engine plugin ChaosUserDataPT
+Mounting Engine plugin ChaosVehiclesPlugin
+Mounting Engine plugin CharacterAI
+Mounting Engine plugin CompositeCore
+Mounting Engine plugin Dataflow
+Mounting Engine plugin EditorDataStorageFeatures
+Mounting Engine plugin EditorDataStorage
+Mounting Engine plugin Fracture
+Mounting Engine plugin FullBodyIK
+Mounting Engine plugin Gauntlet
+Mounting Engine plugin GeometryCollectionPlugin
+Mounting Engine plugin GeometryDataflow
+Mounting Engine plugin Landmass
+Mounting Engine plugin LevelSequenceNavigatorBridge
+Mounting Engine plugin LocalizableMessage
+Mounting Engine plugin NFORDenoise
+Mounting Engine plugin PlanarCut
+Mounting Engine plugin PlatformCrypto
+Mounting Engine plugin PythonScriptPlugin
+Mounting Engine plugin RuntimeTelemetry
+Mounting Engine plugin StructUtils
+The Plugin StructUtils has been marked deprecated for 5.5 and will be removed soon. Please update your dependencies.
+Mounting Engine plugin ToolPresets
+Mounting Engine plugin Water
+Mounting Engine plugin Cascade
+Mounting Engine plugin NiagaraFluids
+Mounting Engine plugin NiagaraSimCaching
+Mounting Engine plugin Niagara
+Mounting Engine plugin AlembicImporter
+Mounting Engine plugin InterchangeAssets
+Mounting Engine plugin InterchangeEditor
+Mounting Engine plugin Interchange
+Mounting Engine plugin Agones
+Mounting Engine plugin AnimationMatchingSuite
+Mounting Engine plugin AudioInspector
+Mounting Engine plugin BackgroundBlurWithMask
+Mounting Engine plugin DragonIKPlugin
+Mounting Engine plugin GCFSM
+Mounting Engine plugin MayaLiveLink
+Mounting Engine plugin AvfMedia
+Mounting Engine plugin BinkMedia
+Mounting Engine plugin ImgMedia
+Mounting Engine plugin MediaCompositing
+Mounting Engine plugin MediaPlate
+Mounting Engine plugin WebMMedia
+Mounting Engine plugin WmfMedia
+Mounting Engine plugin MeshPainting
+Mounting Engine plugin TcpMessaging
+Mounting Engine plugin UdpMessaging
+Mounting Engine plugin MetaHumanSDK
+Mounting Engine plugin ActorSequence
+Mounting Engine plugin LevelSequenceEditor
+Mounting Engine plugin MovieRenderPipeline
+Mounting Engine plugin SequencerScripting
+Mounting Engine plugin TemplateSequence
+Mounting Engine plugin NNEDenoiser
+Mounting Engine plugin NNERuntimeORT
+Mounting Engine plugin EOSOverlayInputProvider
+Mounting Engine plugin EOSShared
+Mounting Engine plugin OnlineBase
+Mounting Engine plugin OnlineServices
+Mounting Engine plugin OnlineSubsystemEOS
+Mounting Engine plugin OnlineSubsystemNull
+Mounting Engine plugin OnlineSubsystemSteam
+Mounting Engine plugin OnlineSubsystemUtils
+Mounting Engine plugin OnlineSubsystem
+Mounting Engine plugin SocketSubsystemEOS
+Mounting Engine plugin EOSVoiceChat
+Mounting Engine plugin LauncherChunkInstaller
+Mounting Engine plugin ActorLayerUtilities
+Mounting Engine plugin AndroidFileServer
+Mounting Engine plugin AndroidPermission
+Mounting Engine plugin AppleImageUtils
+Mounting Engine plugin ArchVisCharacter
+Mounting Engine plugin AssetTags
+Mounting Engine plugin AudioCapture
+Mounting Engine plugin AudioModulation
+Mounting Engine plugin AudioSynesthesia
+Mounting Engine plugin AudioWidgets
+Mounting Engine plugin CableComponent
+Mounting Engine plugin ChunkDownloader
+Mounting Engine plugin ComputeFramework
+Mounting Engine plugin CustomMeshComponent
+Mounting Engine plugin DataRegistry
+Mounting Engine plugin SQLiteCore
+Mounting Engine plugin ExampleDeviceProfileSelector
+Mounting Engine plugin GameFeatures
+Mounting Engine plugin GameplayAbilities
+Mounting Engine plugin GameplayStateTree
+Mounting Engine plugin GeometryCache
+Mounting Engine plugin GeometryProcessing
+Mounting Engine plugin GeometryScripting
+Mounting Engine plugin GooglePAD
+Mounting Engine plugin HairStrands
+Mounting Engine plugin LocationServicesBPLibrary
+Mounting Engine plugin MeshModelingToolset
+Mounting Engine plugin Metasound
+Mounting Engine plugin MobilePatchingUtils
+Mounting Engine plugin ModelViewViewModel
+Mounting Engine plugin ModularGameplay
+Mounting Engine plugin MsQuic
+Mounting Engine plugin ProceduralMeshComponent
+Mounting Engine plugin PropertyAccessEditor
+Mounting Engine plugin PropertyBindingUtils
+Mounting Engine plugin ReplicationGraph
+Mounting Engine plugin ResonanceAudio
+Mounting Engine plugin RigVM
+Mounting Engine plugin SignificanceManager
+Mounting Engine plugin SoundFields
+Mounting Engine plugin SoundUtilities
+Mounting Engine plugin Soundscape
+Mounting Engine plugin StateTree
+Mounting Engine plugin SteamShared
+Mounting Engine plugin SteamSockets
+Mounting Engine plugin Synthesis
+Mounting Engine plugin WaveTable
+Mounting Engine plugin WebMMoviePlayer
+Mounting Engine plugin WindowsDeviceProfileSelector
+Mounting Engine plugin WindowsMoviePlayer
+Mounting Engine plugin XInputDevice
+Mounting Engine plugin AutomationDriverTests
+Mounting Engine plugin EditorTests
+Mounting Engine plugin FbxAutomationTestBuilder
+Mounting Engine plugin FunctionalTestingEditor
+Mounting Engine plugin InterchangeTests
+Mounting Engine plugin PythonAutomationTest
+Mounting Engine plugin RHITests
+Mounting Engine plugin RuntimeTests
+Mounting Engine plugin TestSamples
+Mounting Engine plugin TraceUtilities
+Mounting Engine plugin CameraCalibrationCore
+Mounting Engine plugin LensComponent
+Mounting Engine plugin LiveLinkCamera
+Mounting Engine plugin Takes
+Mounting Engine plugin WorldMetrics
+Mounting Project plugin SideFX_Labs
+Applying CVar settings from Section [/Script/FFXFSRSettings.FFXFSRSettings] File [Engine]
+Log category R5LogDataKeeper verbosity has been raised to Verbose.
+Log category R5LogSocketSubsystem verbosity has been raised to VeryVerbose.
+Log category R5LogWorldGeneratorSubsystem verbosity has been raised to Verbose.
+Log category R5LogCoopProxy verbosity has been raised to Verbose.
+Log category R5LogIceProtocol verbosity has been raised to Verbose.
+Log category R5LogAsioWrapper verbosity has been raised to Verbose.
+Log category R5LogP2pGate verbosity has been raised to Verbose.
+Log category R5LogNetCm verbosity has been raised to Verbose.
+Loaded DLSS-SR plugin version 8.4.0-NGX310.4.0
+FNGXVulkanRHIPreInitModule::StartupModule Enter
+Using Default RHI: D3D12
+Using Highest Feature Level of D3D12: SM6
+Loading RHI module D3D12RHI
+Checking if RHI D3D12 with Feature Level SM6 is supported by your system.
+Found D3D12 adapter 0: NVIDIA GeForce RTX 4060 (VendorId: 10de, DeviceId: 2882, SubSysId: 89191043, Revision: 00a1
+  Max supported Feature Level 12_2, shader model 6.7, binding tier 3, wave ops supported, atomic64 supported
+  Adapter has 7956MB of dedicated video memory, 0MB of dedicated system memory, and 15931MB of shared system memory, 1 output[s], UMA:false
+  Driver Version: 591.44 (internal:32.0.15.9144, unified:591.44)
+     Driver Date: 12-2-2025
+Found D3D12 adapter 1: AMD Radeon(TM) Graphics (VendorId: 1002, DeviceId: 164e, SubSysId: 164e1002, Revision: 00c7
+  Max supported Feature Level 12_1, shader model 6.7, binding tier 3, wave ops supported, atomic64 supported
+  Adapter has 485MB of dedicated video memory, 0MB of dedicated system memory, and 15931MB of shared system memory, 1 output[s], UMA:true
+  Driver Version: AMD Software: Adrenalin Edition 24.10.27.01 (internal:32.0.11027.1003, unified:32.0.11027.1003)
+     Driver Date: 8-27-2024
+Found D3D12 adapter 2: Microsoft Basic Render Driver (VendorId: 1414, DeviceId: 008c, SubSysId: 0000, Revision: 0000
+  Max supported Feature Level 12_1, shader model 6.7, binding tier 3, wave ops supported, atomic64 supported
+  Adapter has 0MB of dedicated video memory, 0MB of dedicated system memory, and 15931MB of shared system memory, 0 output[s], UMA:true
+DirectX Agility SDK runtime found.
+Chosen D3D12 Adapter Id = 0
+RHI D3D12 with Feature Level SM6 is supported and will be used.
+GetSelectedDynamicRHIModuleName = D3D12RHI
+VulkanRHI is not the active DynamicRHI; skipping of pregistering the required NGX DLSS Vulkan device and instance extensions via the VulkanRHIBridge
+FNGXVulkanRHIPreInitModule::StartupModule Leave
+Loaded Streamline plugin version 8.4.0-SL2.9.0
+FSR Temporal Upscaling Module Started
+FFX Frame Interpolation Module Started
+WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+Applying CVar settings from Section [/Script/CompositeCore.CompositeCorePluginSettings] File [Engine]
+NFORDenoise function starting up
+Loaded "C:/Users/Elias3000/Documents/frans spel/Windrose/Windrose/Engine/Binaries/Win64/EOSSDK-Win64-Shipping.dll"
+FEOSSDKManager::Initialize Initializing EOSSDK Version:1.17.0-41373641
+Using libcurl 8.12.1
+ - built for Windows
+ - supports SSL with OpenSSL/1.1.1t
+ - supports HTTP deflate (compression) using libz 1.3
+ - other features:
+     CURL_VERSION_SSL
+     CURL_VERSION_LIBZ
+     CURL_VERSION_IPV6
+     CURL_VERSION_ASYNCHDNS
+     CURL_VERSION_LARGEFILE
+     CURL_VERSION_TLSAUTH_SRP
+     CURL_VERSION_HTTP2
+ CurlRequestOptions (configurable via config and command line):
+ - bVerifyPeer = false  - Libcurl will NOT verify peer certificate
+ - bUseHttpProxy = false  - Libcurl will NOT use HTTP proxy
+ - bDontReuseConnections = false  - Libcurl will reuse connections
+ - MaxHostConnections = 16  - Libcurl will limit the number of connections to a host
+ - LocalHostAddr = Default
+ - BufferSize = 65536
+CreateHttpThread using FCurlMultiPollEventLoopHttpThread
+Creating http thread with maximum 256 concurrent requests
+LogEOS: [Boot] EOSSDK Version 1.17.0-41373641 booting at 2026-05-26T19:27:51.550Z using C
+LogEOS: [Boot] EOSSDK Platform Properties [OS=Windows/10.0.26100.8328.64bit, ClientId=xyza78912r6Io1hBy5XkWofn4MrRIx3b, ProductId=37958149814246918b62a0da04d31e21, SandboxId=be97fd77ca9544d6ba58fbe220370a16, DeploymentId=3f96d2efd5404284ae715c1a8ef5bef8, ProductName=R5, ProductVersion=UE5-CL-0, IsServer=false, Flags=None]
+LogEOSAnalytics: Start Session (User: ...)
+LogEOSOverlay: OverlayPath registry key found in HKCU
+LogEOSOverlay: Overlay library loaded, version ++EOSSDK+Release-Overlay-CL-45834608
+LogEOSOverlay: Beginning dxgi factory detour
+LogEOSOverlay: Factory detour complete
+LogEOSOverlay: Beginning swap chain detour
+LogEOSOverlay: Attempting to create swap chain using D3D11
+LogEOSOverlay: Successfully created swap chain using D3D11 with feature level b000
+LogEOSOverlay: Swapchain detour complete
+LogEOSOverlay: Overlay loaded and initialized
+LogEOSUI: Hot key event ignored because there are no known users.
+LogEOSAntiCheat: [AntiCheatClient] Anti-cheat client not available. Verify that the game was started using the anti-cheat bootstrapper if you intend to use it.
+LogEOSRTC: LibRTCCore: Initializing LibRTC...
+LogEOS: SetApplicationStatus - OldStatus: EOS_AS_Foreground, NewStatus: EOS_AS_Foreground, Current Time: 0001.01.01-00.00.00
+LogEOS: SetNetworkStatus - OldStatus: EOS_NS_Online, NewStatus: EOS_NS_Online
+LogEOS: Updating Platform SDK Config, Time: 0.002102
+OSS: Created online subsystem instance for: EOS
+OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for type [EOS]
+ExecutableName: Windrose-Win64-Shipping.exe
+Build: UE5-CL-0
+Platform=Windows
+MachineId=84787bee48aaf3c89db301b6fbafc4e5
+DeviceId=
+Engine Version: 5.6.1-0+UE5
+Compatible Engine Version: 5.6.0-0+UE5
+Net CL: 0
+OS: Windows 11 (24H2) [10.0.26100.8457] (), CPU: AMD Ryzen 5 7600X 6-Core Processor             , GPU: NVIDIA GeForce RTX 4060
+Compiled (64-bit): Mar 16 2026 14:09:08
+Architecture: x64
+Compiled with Visual C++: 19.38.33145.00
+Build Configuration: Shipping
+Branch Name: UE5
+Command Line:  -AUTH_LOGIN=unused -AUTH_PASSWORD=13371337133713371337133713371337 -AUTH_TYPE=exchangecode -epicapp=d08157fbe22d45fcba452680857ac58d -epicenv=Prod -epicdeploymentid=3f96d2efd5404284ae715c1a8ef5bef8 -EpicPortal -epicusername=baggaboooom -epicuserid=d8b827525901467d8b453abcb2775731 -epiclocale=en -epicsandboxid=be97fd77ca9544d6ba58fbe220370a16
+Base Directory: C:/Users/Elias3000/Documents/frans spel/Windrose/Windrose/R5/Binaries/Win64/
+Allocator: Binned2
+Installed Engine Build: 1
+This binary is optimized with LTO: no, PGO: no, instrumented for PGO data collection: no
+Presizing for max 2097152 objects, including 1 objects not considered by GC.
+Object subsystem initialized
+Set CVar [[r.setres:1280x720]]
+Set CVar [[fx.NiagaraAllowRuntimeScalabilityChanges:1]]
+Set CVar [[r.Nanite.Streaming.ReservedResources:1]]
+Set CVar [[D3D12.Bindless.ResourceDescriptorHeapSize:32768]]
+Set CVar [[D3D12.Bindless.SamplerDescriptorHeapSize:2048]]
+Set CVar [[r.PSOPrecache.GlobalShaders:1]]
+Set CVar [[r.VRS.EnableSoftware:1]]
+Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
+Set CVar [[Automation.SkipStackWalk:1]]
+Set CVar [[r.NGX.LogLevel:0 ; DLSS/FG logging is too verbose even with default settings.]]
+Applying CVar settings from Section [/Script/Engine.RendererSettings] File [Engine]
+Set CVar [[r.GPUCrashDebugging:0]]
+Set CVar [[r.Shaders.RemoveUnusedInterpolators:1]]
+Set CVar [[r.Shadow.DetectVertexShaderLayerAtRuntime:1]]
+Set CVar [[r.ReflectionMethod:1]]
+Set CVar [[r.GenerateMeshDistanceFields:1]]
+Set CVar [[r.DynamicGlobalIlluminationMethod:1]]
+Set CVar [[r.Lumen.TraceMeshSDFs:0]]
+Set CVar [[r.Shadow.Virtual.Enable:1]]
+Set CVar [[r.DefaultFeature.AutoExposure.ExtendDefaultLuminanceRange:1]]
+Set CVar [[r.AllowStaticLighting:0]]
+Set CVar [[r.AllowOcclusionQueries:0]]
+Set CVar [[r.VirtualTextures:1]]
+Set CVar [[r.VelocityOutputPass:1]]
+Set CVar [[grass.GrassMap.UseRuntimeGeneration:0 ; We use custom grass generation.]]
+Set CVar [[r.Water.SingleLayer.Reflection:3]]
+Set CVar [[r.Nanite.MaxPixelsPerEdge:2.5]]
+Set CVar [[r.Nanite.Streaming.StreamingPoolSize:256]]
+Set CVar [[r.DistanceFields.SurfaceBiasExpand:0.5]]
+Set CVar [[r.Water.SingleLayer.DepthPrepass:1]]
+Set CVar [[r.Water.SingleLayer.ShadersSupportVSMFiltering:1]]
+Set CVar [[r.Water.SingleLayer.VSMFiltering:1]]
+Set CVar [[r.Water.SingleLayerWater.SupportCloudShadow:1]]
+Set CVar [[r.LocalFogVolume.RenderDuringHeightFogPass:1]]
+Set CVar [[r.LocalFogVolume.RenderIntoVolumetricFog:0]]
+Set CVar [[r.LocalFogVolume.GlobalStartDistance:200]]
+Set CVar [[r.Lumen.ScreenProbeGather.ShortRangeAO.ScreenSpace.SlopeCompareToleranceScale:1.0 ; More Intense Lumen AO]]
+Set CVar [[r.Lumen.ScreenProbeGather.ShortRangeAO.ScreenSpace.FoliageOcclusionStrength:0.75 ; More intense Lumen AO on foliage]]
+Set CVar [[r.AllowHDR:1]]
+Set CVar [[r.VolumetricRenderTarget.Mode:2 ; 0 Produce VolCloud render artifacts on quick motion when overlaped by opaque objects]]
+Set CVar [[r.VolumetricCloud.ApplyFogLate:1 ; Prevents black shadow artifact from moving obects on clouds in Mode2]]
+Set CVar [[r.VolumetricRenderTarget.R5Mode2JitteredUpsampleOffset:0.8 ; Jittered upsample acts like a blur]]
+Set CVar [[r.VolumetricRenderTarget.R5SendPixelOffsetsDirectlyToMode2:1 ; Fixes stripes/blocking artifacts on reconstructed Mode 2 clouds]]
+Set CVar [[r.VolumetricCloud.R5Mode2MaxOccludedSamples:48 ; Reduces trace step count if a sample is behind depth buffer. Reduces cloud perf hit when something occludes clouds. If we discarded occluded samples completely, we'd see heavy ghosting.]]
+Set CVar [[r.VolumetricCloud.ViewRaySampleMaxCount:128 ; Reduces max steps a ray can take when tracing clouds. Makes clouds "sandier" but improves render performance]]
+Set CVar [[r.R5.PLB.Enable:1]]
+Set CVar [[r.R5.Wetness.DownsamplingSampleOffset:2 ; Wetness mask blur intensity]]
+Set CVar [[r.CustomDepth:0 ; Why was it enabled?]]
+Set CVar [[r.Nanite.Tessellation:0 ; We don't use it, and it wastes CPU/GPU on related work.]]
+Set CVar [[r.Nanite.ShadeBinningMode:1 ; Does not produce visible artifacts and is up to 10% faster. It seems, Nanite frequently can't prove our materials don't actually need 2x2 raster.]]
+Set CVar [[r.Lumen.ScreenProbeGather.SimpleDiffuseEverywhereExceptHair:1 ; Why was is disabled?]]
+Set CVar [[r.LumenScene.GlobalSDF.Resolution:256]]
+Set CVar [[r.LumenScene.SurfaceCache.AtlasSize:2048 ; even with half the default size we consume only about 50% texture space]]
+Set CVar [[r.SkyLight.RealTimeReflectionCapture.ResolutionOverride:64]]
+Set CVar [[r.AOGlobalDFResolution:256; Depending on whether Lumen is enabled or not, one of these two is used. Keep them in sync so that visuals stay consistent. GDF shadows heavily depend on GDF resolution.]]
+Set CVar [[r.Shadow.Virtual.AllowScreenOverflowMessages:0; People easily surpass light count for Single Pass Resolve. We've yet to see serious shadow artifacts, disable this message so that it does not annoy anyone.]]
+Set CVar [[r.HeightFieldShadowing:0; Change along with r.R5LandscapeRenderer.UseDistanceFieldShadows. Otherwise you'll get double shadows from both VSM and DFS.]]
+Set CVar [[r.HFShadowQuality:0 ; 1 uses less steps, but seems there's not much quality loss. More importantly, level 2 tries to trace holes for landscape holes, and we don't support/need them.]]
+Set CVar [[r.R5LandscapeRenderer.UseDistanceFieldShadows:1]]
+Set CVar [[r.HeightFields.AtlasDimInTiles:32 ; 52 islands on multi are too much for default 16. TODO: RRR-18886]]
+Set CVar [[r.TranslucencyLightingVolume.Temporal:1 ; Small optimization for translucent lighting]]
+Set CVar [[r.PSOPrecache.ProxyCreationDelayStrategy:1]]
+Set CVar [[r.FidelityFX.FSR.Enabled:0 ; Start with upscalers disabled by default]]
+Set CVar [[r.NGX.DLSS.Enable:0]]
+Set CVar [[r.FidelityFX.FI.Enabled:0]]
+Set CVar [[r.Streamline.DLSSG.Enable:0]]
+Set CVar [[t.Streamline.Reflex.HandleMaxTickRate:false ; let engine always handle tickrate. Otherwise it may lead to Reflex gradually reducing frame rate when DLSS frame gen is disabled or frequently toggled between FSR FI and DLSS FG]]
+Set CVar [[r.NIS.Upscaling:0]]
+Set CVar [[r.NIS.Enable:0]]
+Set CVar [[r.Reflections.Denoiser:0 ; Come to think of it, on low power platforms (looking at you, Steam Deck) even built-in denoiser is very expensive (2.5 ms GPU). The game is running on low already, some grain in the image is expected. TODO: make this a scalability CVar?]]
+Set CVar [[R5.NegativeSpace.DisablePostProcessingForMainWorld:0 ; Should prevent reinitialization for upscalers/fg]]
+Set CVar [[R5.NegativeSpace.CameraCutOnClose:1]]
+Set CVar [[R5.NegativeSpace.FreeResourcesOnClose:1]]
+Set CVar [[R5.NegativeSpace.ForceEnableWorldRenderingOnShutdown:1]]
+Applying CVar settings from Section [/Script/Engine.RendererOverrideSettings] File [Engine]
+Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [Engine]
+Set CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+Set CVar [[s.AsyncLoadingThreadEnabled:1]]
+Set CVar [[s.EventDrivenLoaderEnabled:1]]
+Set CVar [[s.WarnIfTimeLimitExceeded:0]]
+Set CVar [[s.TimeLimitExceededMultiplier:1.5]]
+Set CVar [[s.TimeLimitExceededMinTime:0.005]]
+Set CVar [[s.UseBackgroundLevelStreaming:1]]
+Set CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+Set CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+Set CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+Set CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+Set CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+Set CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+Set CVar [[s.FlushStreamingOnExit:1]]
+Applying CVar settings from Section [/Script/Engine.GarbageCollectionSettings] File [Engine]
+Set CVar [[gc.MaxObjectsNotConsideredByGC:1]]
+Set CVar [[gc.FlushStreamingOnGC:0]]
+Set CVar [[gc.NumRetriesBeforeForcingGC:10]]
+Set CVar [[gc.AllowParallelGC:1]]
+Set CVar [[gc.TimeBetweenPurgingPendingKillObjects:61.1]]
+Set CVar [[gc.MaxObjectsInEditor:25165824]]
+Set CVar [[gc.IncrementalBeginDestroyEnabled:1]]
+Set CVar [[gc.CreateGCClusters:1]]
+Set CVar [[gc.MinGCClusterSize:5]]
+Set CVar [[gc.AssetClustreringEnabled:0]]
+Set CVar [[gc.ActorClusteringEnabled:0]]
+Set CVar [[gc.VerifyUObjectsAreNotFGCObjects:0]]
+Set CVar [[gc.GarbageEliminationEnabled:1]]
+Applying CVar settings from Section [/Script/Engine.NetworkSettings] File [Engine]
+Set CVar [[n.VerifyPeer:0]]
+Applying CVar settings from Section [ViewDistanceQuality@3] File [Scalability]
+Set CVar [[r.SkeletalMeshLODBias:0]]
+Set CVar [[r.ViewDistanceScale:1.0]]
+Applying CVar settings from Section [AntiAliasingQuality@3] File [Scalability]
+Set CVar [[r.FXAA.Quality:4]]
+Set CVar [[r.TemporalAA.Quality:2]]
+Set CVar [[r.TSR.History.R11G11B10:1]]
+Set CVar [[r.TSR.History.ScreenPercentage:100]]
+Set CVar [[r.TSR.History.UpdateQuality:3]]
+Set CVar [[r.TSR.ShadingRejection.Flickering:1]]
+Set CVar [[r.TSR.RejectionAntiAliasingQuality:2]]
+Set CVar [[r.TSR.ReprojectionField:1]]
+Set CVar [[r.TSR.Resurrection:1]]
+Applying CVar settings from Section [ShadowQuality@3] File [Scalability]
+Set CVar [[r.LightFunctionQuality:1]]
+Set CVar [[r.ShadowQuality:5]]
+Set CVar [[r.Shadow.CSM.MaxCascades:10]]
+Set CVar [[r.Shadow.MaxResolution:2048]]
+Set CVar [[r.Shadow.MaxCSMResolution:2048]]
+Set CVar [[r.Shadow.RadiusThreshold:0.01]]
+Set CVar [[r.Shadow.DistanceScale:1.0]]
+Set CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+Set CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+Set CVar [[r.DistanceFieldShadowing:1]]
+Set CVar [[r.VolumetricFog:1]]
+Set CVar [[r.VolumetricFog.GridPixelSize:16]]
+Set CVar [[r.VolumetricFog.GridSizeZ:128]]
+Set CVar [[r.VolumetricFog.HistoryMissSupersampleCount:16]]
+Set CVar [[r.LightMaxDrawDistanceScale:1.0]]
+Set CVar [[r.CapsuleShadows:1]]
+Set CVar [[r.Shadow.Virtual.MaxPhysicalPages:4096]]
+Set CVar [[r.Shadow.Virtual.ResolutionLodBiasDirectional:-0.5  ; R5: From -1.5. Lower shadow resolution to decrease peak page count.]]
+Set CVar [[r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving:-1.5]]
+Set CVar [[r.Shadow.Virtual.ResolutionLodBiasLocal:0]]
+Set CVar [[r.Shadow.Virtual.ResolutionLodBiasLocalMoving:1.0]]
+Set CVar [[r.Shadow.Virtual.SMRT.RayCountDirectional:8]]
+Set CVar [[r.Shadow.Virtual.SMRT.SamplesPerRayDirectional:4]]
+Set CVar [[r.Shadow.Virtual.SMRT.RayCountLocal:8]]
+Set CVar [[r.Shadow.Virtual.SMRT.SamplesPerRayLocal:4]]
+Set CVar [[r.Shadow.Virtual.SMRT.TexelDitherScaleDirectional:2]]
+Set CVar [[r.Shadow.Virtual.SMRT.TexelDitherScaleLocal:2]]
+Set CVar [[r.Shadow.Virtual.Clipmap.EnableAmortizedDirectionalShadows:1]]
+Set CVar [[r.Shadow.Virtual.Clipmap.LastLevel:16]]
+Set CVar [[r.DFShadowQuality:3]]
+Set CVar [[r.VolumetricFog.ConservativeDepth:1]]
+Set CVar [[r.VolumetricFog.DepthDistributionScale:8]]
+Set CVar [[r.VolumetricFog.HistoryWeight:0.9]]
+Set CVar [[r.VolumetricFog.UpsampleJitterMultiplier:0]]
+Set CVar [[r.VolumetricFog.LightFunction:0]]
+Set CVar [[r.VolumetricRenderTarget.Scale:1.0]]
+Applying CVar settings from Section [GlobalIlluminationQuality@3] File [Scalability]
+Set CVar [[r.DistanceFieldAO:1]]
+Set CVar [[r.SkylightIntensityMultiplier:1]]
+Set CVar [[r.AOQuality:2]]
+Set CVar [[r.Lumen.DiffuseIndirect.Allow:1]]
+Set CVar [[r.LumenScene.DirectLighting.MaxLightsPerTile:8]]
+Set CVar [[r.LumenScene.DirectLighting.UpdateFactor:32]]
+Set CVar [[r.LumenScene.Radiosity.UpdateFactor:64]]
+Set CVar [[r.LumenScene.Radiosity.ProbeSpacing:8]]
+Set CVar [[r.LumenScene.Radiosity.HemisphereProbeResolution:4]]
+Set CVar [[r.Lumen.TraceMeshSDFs.Allow:1]]
+Set CVar [[r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution:16]]
+Set CVar [[r.Lumen.ScreenProbeGather.RadianceCache.NumProbesToTraceBudget:300]]
+Set CVar [[r.Lumen.ScreenProbeGather.DownsampleFactor:16]]
+Set CVar [[r.Lumen.ScreenProbeGather.NumAdaptiveProbes:8]]
+Set CVar [[r.Lumen.ScreenProbeGather.TracingOctahedronResolution:8]]
+Set CVar [[r.Lumen.ScreenProbeGather.IrradianceFormat:0]]
+Set CVar [[r.Lumen.ScreenProbeGather.StochasticInterpolation:1]]
+Set CVar [[r.Lumen.ScreenProbeGather.FullResolutionJitterWidth:1]]
+Set CVar [[r.Lumen.ScreenProbeGather.TwoSidedFoliageBackfaceDiffuse:1]]
+Set CVar [[r.Lumen.ScreenProbeGather.ScreenTraces.HZBTraversal.FullResDepth:1]]
+Set CVar [[r.Lumen.ScreenProbeGather.ShortRangeAO.HardwareRayTracing:0]]
+Set CVar [[r.Lumen.ScreenProbeGather.ShortRangeAO.BentNormal:1]]
+Set CVar [[r.Lumen.TranslucencyVolume.GridPixelSize:64]]
+Set CVar [[r.Lumen.TranslucencyVolume.TraceFromVolume:0]]
+Set CVar [[r.Lumen.TranslucencyVolume.TracingOctahedronResolution:4]]
+Set CVar [[r.Lumen.TranslucencyVolume.RadianceCache.ProbeResolution:8]]
+Set CVar [[r.Lumen.TranslucencyVolume.RadianceCache.NumProbesToTraceBudget:200]]
+Set CVar [[r.RayTracing.Scene.BuildMode:1]]
+Set CVar [[r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor:1]]
+Set CVar [[r.Lumen.TranslucencyVolume.RadianceCache:1]]
+Set CVar [[r.LumenScene.GlobalSDF.SimpleCoverageBasedExpand:1; Fixes overly dark DFAO for complex geometry like ferns]]
+Set CVar [[r.LumenScene.DirectLighting:1]]
+Set CVar [[r.LumenScene.SurfaceCache.CardCaptureRefreshFraction:0]]
+Set CVar [[r.AOApplyToStaticIndirect:0]]
+Set CVar [[r.Lumen.ScreenProbeGather.ScreenTraces:1]]
+Applying CVar settings from Section [ReflectionQuality@3] File [Scalability]
+Set CVar [[r.SSR.Quality:3]]
+Set CVar [[r.SSR.HalfResSceneColor:1]]
+Set CVar [[r.Lumen.Reflections.Allow:1]]
+Set CVar [[r.Lumen.Reflections.DownsampleFactor:2]]
+Set CVar [[r.Lumen.Reflections.MaxRoughnessToTraceForFoliage:0.2]]
+Set CVar [[r.Lumen.ScreenProbeGather.MaxRoughnessToEvaluateRoughSpecularForFoliage:0.8]]
+Set CVar [[r.Lumen.Reflections.ScreenSpaceReconstruction.NumSamples:5]]
+Set CVar [[r.Lumen.Reflections.ScreenSpaceReconstruction.MinWeight:0]]
+Set CVar [[r.Lumen.TranslucencyReflections.FrontLayer.Allow:1]]
+Set CVar [[r.Lumen.TranslucencyReflections.FrontLayer.Enable:0]]
+Set CVar [[r.Lumen.Reflections.MaxRoughnessToTrace:0.4]]
+Applying CVar settings from Section [PostProcessQuality@3] File [Scalability]
+Set CVar [[r.MotionBlurQuality:4]]
+Set CVar [[r.MotionBlur.HalfResGather:1]]
+Set CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+Set CVar [[r.AmbientOcclusionMaxQuality:100]]
+Set CVar [[r.AmbientOcclusionLevels:-1]]
+Set CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+Set CVar [[r.DepthOfFieldQuality:2]]
+Set CVar [[r.RenderTargetPoolMin:400]]
+Set CVar [[r.LensFlareQuality:0]]
+Set CVar [[r.SceneColorFringeQuality:1]]
+Set CVar [[r.EyeAdaptationQuality:2]]
+Set CVar [[r.BloomQuality:4]]
+Set CVar [[r.Bloom.ScreenPercentage:70.711]]
+Set CVar [[r.FastBlurThreshold:3]]
+Set CVar [[r.Upscale.Quality:3]]
+Set CVar [[r.LightShaftQuality:1]]
+Set CVar [[r.Filter.SizeScale:1]]
+Set CVar [[r.Tonemapper.Quality:5]]
+Set CVar [[r.DOF.Gather.ResolutionDivisor:2         ; lower gathering resolution]]
+Set CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+Set CVar [[r.DOF.Gather.PostfilterMethod:2          ; Median3x3 postfilering method]]
+Set CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+Set CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+Set CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+Set CVar [[r.DOF.Scatter.BackgroundCompositing:1    ; additive background scattering]]
+Set CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+Set CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+Set CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+Set CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+Set CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+Set CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+Set CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+Applying CVar settings from Section [TextureQuality@3] File [Scalability]
+Set CVar [[r.Streaming.MipBias:0]]
+Set CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+Set CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+Set CVar [[r.Streaming.Boost:1]]
+Set CVar [[r.MaxAnisotropy:8]]
+Set CVar [[r.VT.MaxAnisotropy:8]]
+Set CVar [[r.Streaming.LimitPoolSizeToVRAM:1]]
+Set CVar [[r.Streaming.PoolSize:1000]]
+Set CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+Set CVar [[R5.Volumization.HeightsDownsampleFactor:1]]
+Set CVar [[R5.Volumization.BiomeWeightsDownsampleFactor:1]]
+Applying CVar settings from Section [EffectsQuality@3] File [Scalability]
+Set CVar [[r.TranslucencyLightingVolumeDim:64]]
+Set CVar [[r.RefractionQuality:2]]
+Set CVar [[r.SceneColorFormat:3]]
+Set CVar [[r.DetailMode:2]]
+Set CVar [[r.TranslucencyVolumeBlur:1]]
+Set CVar [[r.SSS.Scale:0.75]]
+Set CVar [[r.SSS.SampleSet:1]]
+Set CVar [[r.SSS.Quality:1]]
+Set CVar [[r.SSS.HalfRes:1]]
+Set CVar [[r.SSGI.Quality:2]]
+Set CVar [[r.EmitterSpawnRateScale:1.0]]
+Set CVar [[r.ParticleLightQuality:1]]
+Set CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+Set CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:4]]
+Set CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+Set CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+Set CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+Set CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:64.0]]
+Set CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+Set CVar [[r.SkyAtmosphere.SampleCountMax:64.0]]
+Set CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+Set CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+Set CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+Set CVar [[fx.Niagara.QualityLevel:3]]
+Set CVar [[r.Refraction.OffsetQuality:1]]
+Set CVar [[r.HeterogeneousVolumes.DownsampleFactor:2]]
+Set CVar [[r.HeterogeneousVolumes.MaxStepCount:256]]
+Set CVar [[r.HeterogeneousVolumes.Shadows.Resolution:256]]
+Set CVar [[r.HeterogeneousVolumes.Shadows.MaxSampleCount:8]]
+Set CVar [[r.HeterogeneousVolumes.UseExistenceMask:0]]
+Set CVar [[r.SkyLight.RealTimeReflectionCapture:1]]
+Applying CVar settings from Section [FoliageQuality@3] File [Scalability]
+Set CVar [[foliage.DensityScale:0.8]]
+Set CVar [[grass.DensityScale:0.8]]
+Applying CVar settings from Section [ShadingQuality@3] File [Scalability]
+Set CVar [[r.HairStrands.SkyLighting.IntegrationType:2]]
+Set CVar [[r.HairStrands.SkyAO.SampleCount:4]]
+Set CVar [[r.HairStrands.Visibility.MSAA.SamplePerPixel:4]]
+Set CVar [[r.AnisotropicMaterials:1]]
+Set CVar [[r.MaterialQualityLevel:1]]
+Set CVar [[R5.Water.RenderQuality:2]]
+Set CVar [[R5.Water.GeometryQuality:2]]
+Set CVar [[R5.Water.MaxVisibleDistanceToCoastlineMeters:1000]]
+Set CVar [[R5.Water.FFTResolutionSmall:256]]
+Applying CVar settings from Section [LandscapeQuality@3] File [Scalability]
+Using Default RHI: D3D12
+Using Highest Feature Level of D3D12: SM6
+Loading RHI module D3D12RHI
+Checking if RHI D3D12 with Feature Level SM6 is supported by your system.
+RHI D3D12 with Feature Level SM6 is supported and will be used.
+Selected Device Profile: [Windows]
+Platform has ~ 32 GB [33411727360 / 34359738368 / 32], which maps to Largest [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+Going up to parent DeviceProfile []
+Pushing Device Profile CVar: [[UI.SlateSDFText.RasterizationMode:Bitmap -> Msdf]]
+Pushing Device Profile CVar: [[UI.SlateSDFText.ResolutionLevel:2 -> 2]]
+Applying CVar settings from Section [ViewDistanceQuality@2] File [Scalability]
+Set CVar [[r.ViewDistanceScale:0.85]]
+Applying CVar settings from Section [AntiAliasingQuality@2] File [Scalability]
+Set CVar [[r.FXAA.Quality:3]]
+Set CVar [[r.TemporalAA.Quality:1]]
+Set CVar [[r.TSR.History.UpdateQuality:2]]
+Set CVar [[r.TSR.RejectionAntiAliasingQuality:1]]
+Applying CVar settings from Section [ShadowQuality@2] File [Scalability]
+Set CVar [[r.Shadow.CSM.MaxCascades:4]]
+Set CVar [[r.Shadow.MaxResolution:1024]]
+Set CVar [[r.Shadow.RadiusThreshold:0.03]]
+Set CVar [[r.Shadow.DistanceScale:0.85]]
+Set CVar [[r.Shadow.CSM.TransitionScale:0.8]]
+Set CVar [[r.Shadow.PreShadowResolutionFactor:0.5]]
+Set CVar [[r.VolumetricFog.GridSizeZ:64]]
+Set CVar [[r.VolumetricFog.HistoryMissSupersampleCount:8]]
+Set CVar [[r.Shadow.Virtual.MaxPhysicalPages:2048]]
+Set CVar [[r.Shadow.Virtual.ResolutionLodBiasDirectional:0]]
+Set CVar [[r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving:0.0]]
+Applying CVar settings from Section [GlobalIlluminationQuality@2] File [Scalability]
+Set CVar [[r.AOQuality:1]]
+Set CVar [[r.LumenScene.DirectLighting.MaxLightsPerTile:4]]
+Set CVar [[r.LumenScene.DirectLighting.UpdateFactor:64]]
+Set CVar [[r.LumenScene.Radiosity.UpdateFactor:128]]
+Set CVar [[r.LumenScene.Radiosity.HemisphereProbeResolution:3]]
+Set CVar [[r.Lumen.TraceMeshSDFs.Allow:0]]
+Set CVar [[r.Lumen.ScreenProbeGather.DownsampleFactor:32]]
+Set CVar [[r.Lumen.ScreenProbeGather.NumAdaptiveProbes:16]]
+Set CVar [[r.Lumen.ScreenProbeGather.IrradianceFormat:1]]
+Set CVar [[r.Lumen.ScreenProbeGather.ScreenTraces.HZBTraversal.FullResDepth:0]]
+Set CVar [[r.Lumen.TranslucencyVolume.GridPixelSize:128]]
+Set CVar [[r.RayTracing.Scene.BuildMode:0]]
+Applying CVar settings from Section [ReflectionQuality@2] File [Scalability]
+Set CVar [[r.SSR.Quality:2]]
+Set CVar [[r.Lumen.Reflections.MaxRoughnessToTraceForFoliage:0.1]]
+Set CVar [[r.Lumen.ScreenProbeGather.MaxRoughnessToEvaluateRoughSpecularForFoliage:0.4]]
+Set CVar [[r.Lumen.Reflections.ScreenSpaceReconstruction.NumSamples:3]]
+Set CVar [[r.Lumen.Reflections.ScreenSpaceReconstruction.MinWeight:1]]
+Set CVar [[r.Lumen.TranslucencyReflections.FrontLayer.Allow:0]]
+Set CVar [[r.Lumen.Reflections.MaxRoughnessToTrace:0.3]]
+Applying CVar settings from Section [PostProcessQuality@2] File [Scalability]
+Set CVar [[r.MotionBlurQuality:3]]
+Set CVar [[r.AmbientOcclusionMipLevelFactor:0.6]]
+Set CVar [[r.AmbientOcclusionRadiusScale:1.5]]
+Set CVar [[r.BloomQuality:3]]
+Set CVar [[r.Bloom.ScreenPercentage:50.000]]
+Set CVar [[r.Filter.SizeScale:0.8]]
+Set CVar [[r.DOF.Gather.AccumulatorQuality:0        ; lower gathering accumulator quality]]
+Set CVar [[r.DOF.Scatter.EnableBokehSettings:0      ; no bokeh simulation when scattering]]
+Set CVar [[r.DOF.Scatter.MaxSpriteRatio:0.04        ; only a maximum of 4% of scattered bokeh]]
+Set CVar [[r.DOF.Recombine.Quality:0                ; no slight out of focus]]
+Set CVar [[r.DOF.TemporalAAQuality:0                ; faster temporal accumulation]]
+Set CVar [[r.DOF.Kernel.MaxForegroundRadius:0.012   ; required because of AccumulatorQuality=0]]
+Set CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.012   ; required because of AccumulatorQuality=0]]
+Applying CVar settings from Section [TextureQuality@2] File [Scalability]
+Set CVar [[r.MaxAnisotropy:4]]
+Set CVar [[r.Streaming.PoolSize:800]]
+Applying CVar settings from Section [EffectsQuality@2] File [Scalability]
+Set CVar [[r.DetailMode:1]]
+Set CVar [[r.EmitterSpawnRateScale:0.5]]
+Set CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:2]]
+Set CVar [[fx.Niagara.QualityLevel:2]]
+Set CVar [[r.HeterogeneousVolumes.MaxStepCount:96]]
+Applying CVar settings from Section [FoliageQuality@2] File [Scalability]
+Applying CVar settings from Section [ShadingQuality@2] File [Scalability]
+Set CVar [[R5.Water.RenderQuality:1]]
+Applying CVar settings from Section [ConsoleVariables] File [Engine]
+Set CVar [[p.Chaos.VelocityField.MaxVelocity:10.0]]
+Set CVar [[p.Chaos.PBDEvolution.UseNestedParallelFor:0]]
+Set CVar [[r.R5MercunaEnableBackfaceCulling:0]]
+Set CVar [[r.Visibility.TaskSchedule:0 ; Do not gather dynamic meshes using background threads. Otherwise, render thread stalls on low core count.]]
+Set CVar [[r.R5LandscapeRenderer.LandscapeLOD0DistributionScale:0.6 ; Fixed coefficients for lower landscape geometry density in the distance. Mostly to massively speed up prepass/basepass for faraway landscapes.]]
+Set CVar [[r.R5LandscapeRenderer.LandscapeLODDistributionScale:0.55]]
+Set CVar [[r.R5LandscapeRenderer.LandscapeComponentEnableRadiusM:6500 ; Distances to enable and disable landscape components. This should reduce the load on landscape render-related activities: less components to calculate LOD for or check view relevance.]]
+Set CVar [[r.R5LandscapeRenderer.LandscapeComponentDisableRadiusM:7000]]
+Set CVar [[r.R5LandscapeRenderer.LODUpdateStartingCost:1.5 ; As we increase component count/decrease component size, we can increase streaming budget.]]
+Set CVar [[a.Budget.Enabled:1]]
+Set CVar [[a.Budget.BudgetMs:1.0]]
+Set CVar [[a.Budget.MinQuality:0.0]]
+Set CVar [[a.Budget.MaxTickRate:20]]
+Set CVar [[a.Budget.WorkUnitSmoothingSpeed:0.1]]
+Set CVar [[a.Budget.AlwaysTickFalloffAggression:0.8]]
+Set CVar [[a.Budget.InterpolationMaxRate:2]]
+Set CVar [[a.Budget.MaxInterpolatedComponents:32]]
+Set CVar [[a.Budget.InterpolateThrottle:1]]
+Set CVar [[a.Budget.InterpolationTickMultiplier:0.75]]
+Set CVar [[a.Budget.InitialEstimatedWorkUnitTime:0.08]]
+Set CVar [[a.Budget.MaxTickedOffsreen:4]]
+Set CVar [[a.Budget.BudgetFactorBeforeReducedWork:1.5]]
+Set CVar [[a.Budget.BudgetFactorBeforeReducedWorkEpsilon:0.25]]
+Set CVar [[a.Budget.BudgetPressureSmoothingSpeed:9.0]]
+Set CVar [[a.Budget.BudgetFactorBeforeAggressiveReducedWork:3.0]]
+Set CVar [[a.Budget.ReducedWorkThrottleMaxPerFrame:4]]
+Set CVar [[a.Budget.GBudgetPressureBeforeEmergencyReducedWork:5.0]]
+Set CVar [[a.Budget.InterpolationFalloffAggression:0.1]]
+Set CVar [[a.Budget.AutoCalculatedSignificanceMaxDistance:30000]]
+Set CVar [[a.Budget.StateChangeThrottleInFrames:30]]
+Set CVar [[a.Budget.ReducedWorkThrottleMinInFrames:30]]
+Set CVar [[a.Budget.ReducedWorkThrottleMaxInFrames:60]]
+Set CVar [[p.Chaos.BroadPhase.MidPhaseRedistributionEnabled:True ; Used to be True by default before 5.6. Improves collision resolve performance on server.]]
+Set CVar [[AudioThread.BatchCommands:False ; RRR-18125; In 5.6 they introduced Audio thread command queue. In Development Game it registers its ticks to a wrong level and it never ticks, just endlessly accumulates commands.]]
+Set CVar [[R5.LoadQualityLevelsMask:3]]
+Computer: DESKTOP-2EAG40G
+User: Elias3000
+CPU Page size=4096, Cores=6
+High frequency timer resolution =10.000000 MHz
+Process is running as part of a Windows Job with separate resource limits
+Memory total: Physical=31.1GB (32GB approx) Virtual=33.1GB
+Platform Memory Stats for Windows
+Process Physical Memory: 255.19 MB used, 840.07 MB peak
+Process Virtual Memory: 207.43 MB used, 209.56 MB peak
+Physical Memory: 10527.15 MB used,  21336.75 MB free, 31863.91 MB total
+Virtual Memory: 12567.42 MB used,  21344.49 MB free, 33911.91 MB total
+WindowsPlatformFeatures enabled
+Physics initialised using underlying interface: Chaos
+Overriding language with engine language configuration option (en).
+Overriding language with engine locale configuration option (en).
+Setting process to per monitor DPI aware
+Available input methods:
+  - Swedish (Sweden) - (Keyboard).
+Activated input method: Swedish (Sweden) - (Keyboard).
+CacheForceMaxTouchpadSensitivityMode SetMaxTouchpadSensitivity
+New Slate User Created. Platform User Id 0, User Index 0, Is Virtual User: 0
+Slate User Registered.  User Index 0, Is Virtual User: 0
+Using Default RHI: D3D12
+Using Highest Feature Level of D3D12: SM6
+Loading RHI module D3D12RHI
+Checking if RHI D3D12 with Feature Level SM6 is supported by your system.
+RHI D3D12 with Feature Level SM6 is supported and will be used.
+Integrated GPU (iGPU): false
+Creating D3D12 RHI with Max Feature Level SM6
+Attached monitors:
+    resolution: 1920x1080, work area: (0, 0) -> (1920, 1032), device: '\\.\DISPLAY1' [PRIMARY]
+    resolution: 1920x1080, work area: (-1920, -92) -> (0, 940), device: '\\.\DISPLAY5'
+Found 2 attached monitors.
+Gathering driver information using Windows Setup API
+RHI Adapter Info:
+            Name: NVIDIA GeForce RTX 4060
+  Driver Version: 591.44 (internal:32.0.15.9144, unified:591.44)
+     Driver Date: 12-2-2025
+    GPU DeviceId: 0x2882 (for the marketing name, search the web for "GPU Device Id")
+InitD3DDevice: -D3DDebug = off -D3D12GPUValidation = off
+Aftermath initialized
+Aftermath enabled. Active feature flags: 
+ - Feature: EnableResourceTracking
+ID3D12Device1 is supported.
+ID3D12Device2 is supported.
+ID3D12Device3 is supported.
+ID3D12Device4 is supported.
+ID3D12Device5 is supported.
+ID3D12Device6 is supported.
+ID3D12Device7 is supported.
+ID3D12Device8 is supported.
+ID3D12Device9 is supported.
+ID3D12Device10 is supported.
+ID3D12Device11 is supported.
+ID3D12Device12 is supported.
+Bindless resources are supported
+Stencil ref from pixel shader is not supported
+Raster order views are supported
+Wave Operations are supported (wave size: min=32 max=32).
+D3D12 ray tracing tier 1.1 and bindless resources are supported.
+Mesh shader tier 1.0 is supported
+AtomicInt64OnTypedResource is supported
+AtomicInt64OnGroupShared is supported
+AtomicInt64OnDescriptorHeapResource is supported
+Shader Model 6.6 atomic64 is supported
+Work Graphs are supported
+[GPUBreadCrumb] Successfully setup breadcrumb resource for DiagnosticBuffer (Queue: 0x0000023072C46800)
+[GPUBreadCrumb] Successfully setup breadcrumb resource for DiagnosticBuffer (Queue: 0x0000023072C46AC0)
+[GPUBreadCrumb] Successfully setup breadcrumb resource for DiagnosticBuffer (Queue: 0x0000023072C46D80)
+Not using pipeline state disk cache per r.D3D12.PSO.DiskCache=0
+Not using driver-optimized pipeline state disk cache per r.D3D12.PSO.DriverOptimizedDiskCache=0
+NVIDIA Shader Execution Reordering interface supported!
+Batched command list execution is disabled for async queues due to known bugs in the current driver.
+Texture pool is 4528 MB (70% of 6469 MB)
+Async texture creation enabled
+RHI has support for 64 bit atomics
+Current RHI supports per-draw and screenspace Variable Rate Shading
+Initializing FReadOnlyCVARCache
+Ray tracing is disabled. Reason: disabled through project setting (r.RayTracing=0).
+XR: Instanced Stereo Rendering is Disabled
+XR: MultiViewport is Disabled
+XR: Mobile Multiview is Disabled
+Using FreeType 2.10.0
+SlateFontServices - WITH_FREETYPE: 1, WITH_HARFBUZZ: 1
+FStreamlineRHIModule::StartupModule Enter
+Using Streamline production binaries from ../../../R5/Plugins/3rdParty/DLSS/Plugins/StreamlineCore/Binaries/ThirdParty/Win64/. Can be overridden via -slbinaries={production,development,debug} command line switches for non-shipping builds
+loading core Streamline functions from Streamline interposer at ../../../R5/Plugins/3rdParty/DLSS/Plugins/StreamlineCore/Binaries/ThirdParty/Win64/sl.interposer.dll
+File '..\..\..\R5\Plugins\3rdParty\DLSS\Plugins\StreamlineCore\Binaries\ThirdParty\Win64\sl.interposer.dll' is signed by NVIDIA and the signature was verified.
+SLInterPoserLibrary = 00007FF9021B0000
+slInit = 00007FF9021B6710
+slShutdown = 00007FF9021B6AD0
+slIsFeatureSupported = 00007FF9021B8440
+slIsFeatureLoaded = 00007FF9021B6D80
+slSetFeatureLoaded = 00007FF9021B6DD0
+slEvaluateFeature = 00007FF9021B75A0
+slAllocateResources = 00007FF9021B7320
+slFreeResources = 00007FF9021B7470
+slSetTag = 00007FF9021B6ED0
+slSetTagForFrame = 00007FF9021B7180
+slGetFeatureRequirements = 00007FF9021B94E0
+slGetFeatureVersion = 00007FF9021B8F60
+slUpgradeInterface = 00007FF9021B7AF0
+slSetConstants = 00007FF9021B72C0
+slGetNativeInterface = 00007FF9021B7870
+slGetFeatureFunction = 00007FF9021BABC0
+slGetNewFrameToken = 00007FF9021BAD60
+slSetD3DDevice = 00007FF9021B76B0
+PlatformCreateStreamlineRHI Enter
+GDynamicRHIName NVIDIA D3D12
+FStreamlineD3D12RHIModule::StartupModule Enter
+DLSS plugin enabled, adding DLSS plugin binary search paths to Streamline init paths
+NVIDIA Streamline interposer plugin sl.interposer.dll found in search path C:/Users/Elias3000/Documents/frans spel/Windrose/Windrose/R5/Plugins/3rdParty/DLSS/Plugins/StreamlineCore/Binaries/ThirdParty/Win64
+NVIDIA NGX DLSS binary nvngx_dlss.dll not found in search path C:/Users/Elias3000/Documents/frans spel/Windrose/Windrose/R5/Plugins/3rdParty/DLSS/Plugins/StreamlineCore/Binaries/ThirdParty/Win64
+NVIDIA Streamline interposer plugin sl.interposer.dll not found in search path C:/Users/Elias3000/Documents/frans spel/Windrose/Windrose/R5/Binaries/ThirdParty/NVIDIA/NGX/Win64
+NVIDIA NGX DLSS binary nvngx_dlss.dll not found in search path C:/Users/Elias3000/Documents/frans spel/Windrose/Windrose/R5/Binaries/ThirdParty/NVIDIA/NGX/Win64
+NVIDIA Streamline interposer plugin sl.interposer.dll not found in search path C:/Users/Elias3000/Documents/frans spel/Windrose/Windrose/Binaries/ThirdParty/NVIDIA/NGX/Win64
+NVIDIA NGX DLSS binary nvngx_dlss.dll not found in search path C:/Users/Elias3000/Documents/frans spel/Windrose/Windrose/Binaries/ThirdParty/NVIDIA/NGX/Win64
+NVIDIA Streamline interposer plugin sl.interposer.dll not found in search path C:/Users/Elias3000/Documents/frans spel/Windrose/Windrose/R5/Plugins/3rdParty/DLSS/Plugins/DLSS/Binaries/ThirdParty/Win64
+NVIDIA NGX DLSS binary nvngx_dlss.dll found in search path C:/Users/Elias3000/Documents/frans spel/Windrose/Windrose/R5/Plugins/3rdParty/DLSS/Plugins/DLSS/Binaries/ThirdParty/Win64
+Loading Streamline Reflex since the corresponding cvar r.Streamline.Load.Reflex is set to true
+Skipping loading Streamline Latewarp since the corresponding UE StreamlineLatewarp plugin is not enabled
+Loading Streamline DLSS-FG since the corresponding cvar r.Streamline.Load.DLSSG is set to true
+Loading Streamline DeepDVC since the corresponding cvar r.Streamline.Load.DeepDVC is set to true
+Setting bAllowOTAUpdate           to 1 default. See -sl{no}ota command line or project and project user settings
+Setting bUseSlSetTag              to 0 default. See -sl{no}settag command line or project and project user settings
+Initializing Streamline
+sl::Preferences::logLevel    = 1. Can be overridden via -slloglevel={0,1,2} command line switches
+sl::Preferences::showConsole = 0. Can be overridden via -sllogconsole={0,1} command line switches
+sl::Preferences::flags       = 0xcd PreferenceFlags::eUseFrameBasedResourceTagging|PreferenceFlags::eLoadDownloadedPlugins|PreferenceFlags::eAllowOTA|PreferenceFlags::eUseManualHooking|PreferenceFlags::eDisableCLStateTracking
+sl::Preferences::featuresToLoad = {kFeatureReflex (3), kFeatureDLSS_G (1000), kFeatureDeepDVC (5)}. Feature loading can be overridden on the command line and console variables:
+command line -sl{no}reflex, -sl{no}dlssg, -sl{no}deepdvc -sl{no}debugoverlay (non-shipping)
+console/config r.Streamline.Load.Reflex, r.Streamline.Load.DLSSG, r.Streamline.Load.DeepDVC
+FStreamlineD3D12RHIModule::StartupModule Leave
+PluginBaseDir ../../../R5/Plugins/3rdParty/DLSS/Plugins/StreamlineCore
+SLBinariesDir ../../../R5/Plugins/3rdParty/DLSS/Plugins/StreamlineCore/Binaries/ThirdParty/Win64/
+FStreamlineRHI::FStreamlineRHI Enter
+FStreamlineRHI::FStreamlineRHI Leave
+FStreamlineD3D12RHI::FStreamlineD3D12RHI Enter
+Registering FStreamlineD3D12DXGISwapchainProvider as IDXGISwapchainProvider, due to a supported feature needing a swap chain provider: (kFeatureDLSS_G, Result::eOk),(kFeatureLatewarp, Result::eErrorFeatureMissing),(kFeatureImGUI, Result::eErrorFeatureMissing). This can be overriden with -sl{no}swapchainprovider
+FStreamlineD3D12RHI::FStreamlineD3D12RHI Leave
+Streamline supported by the NVIDIA D3D12 RHI in the StreamlineD3D12RHI module at runtime
+FStreamlineRHI::PostPlatformRHICreateInit Enter
+RequestedFeatures = kFeatureReflex (3), kFeatureDLSS_G (1000), kFeatureDeepDVC (5))
+LoadedFeatures = kFeatureReflex (3), kFeatureDLSS_G (1000), kFeatureDeepDVC (5))
+SupportedFeatures = kFeatureReflex (3), kFeatureDLSS_G (1000), kFeatureDeepDVC (5))
+FStreamlineRHI::PostPlatformRHICreateInit Leave
+PlatformCreateStreamlineRHI Leave
+FStreamlineRHIModule::StartupModule Leave
+Overriding language with engine language configuration option (en).
+Overriding language with engine locale configuration option (en).
+FAssetRegistry took 0.0012 seconds to start up
+FlushAsyncLoading(1): 1 QueuedPackages, 0 AsyncPackages
+Updated: NewPackages=36989, OldPackages=0, TotalPackages=36990
+LoadPackage: SkipPackage: /Game/EngineMaterials/WorldGridMaterial (0x5177AC052EC3A169) - The package to load does not exist on disk or in the loader
+Failed to find object 'Material /Game/EngineMaterials/WorldGridMaterial.WorldGridMaterial'
+Active device profile: [00007FF45E1C4890][000002317424DB70 66] Windows
+Enforcing FloatRGBA scene color format due to alpha channel requirement.
